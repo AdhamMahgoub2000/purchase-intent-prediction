@@ -107,6 +107,38 @@ docker build -t purchase-intent-app .
 docker run -d -p 8080:8080 purchase-intent-app
 ```
 ______
+- Deployment Demo
+
+The project API is running in a containerized environment using Docker. Below are screenshots showing the FastAPI service in action.
+
+- Predict Endpoint
+Example of sending a session to the `/predict` endpoint and getting a purchase probability:
+
+![Prediction Example](screenshots/project_demo.png)
+
+Sample Test Data
+You can use the following JSON example to test the endpoint:
+
+```json
+{
+  "administrative": 1,
+  "administrative_duration": 7.0,
+  "informational": 0,
+  "informational_duration": 0.0,
+  "productrelated": 7,
+  "productrelated_duration": 151.5,
+  "bouncerates": 0.0,
+  "exitrates": 0.025,
+  "pagevalues": 50.9925,
+  "specialday": 0.0,
+  "month": "may",
+  "operatingsystems": 2,
+  "browser": 2,
+  "region": 1,
+  "traffictype": 1,
+  "visitortype": "returning_visitor",
+  "weekend": false
+}
 - Next Enhancements
 
 	•	Add SHAP explainability
