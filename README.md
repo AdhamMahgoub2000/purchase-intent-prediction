@@ -1,5 +1,19 @@
 - E-Commerce Purchase Intent Prediction
 ________________________________________
+- Project Overview
+
+We built an end-to-end machine learning pipeline:
+	1.	Data preprocessing & feature engineering
+	2.	Model training with:
+	    •	Logistic Regression
+	    •	Random Forest
+	    •	XGBoost
+	3.	Model tuning and evaluation
+	4.	Selecting the best model
+	5.	Saving the model (.bin)
+	6.	Serving predictions via FastAPI
+	7.	Packaging everything in Docker for easy deployment
+______
 
 - Problem Description
 
@@ -19,21 +33,6 @@ ______
 - Solution Overview
 
 We use user-behavior data to train multiple ML models (Logistic Regression, Random Forest, and XGBoost), evaluate them on real metrics, select the best performing one, and deploy it behind a FastAPI endpoint packaged with Docker for reproducibility and production use.
-______
-
-- Project Overview
-
-We built an end-to-end machine learning pipeline:
-	1.	Data preprocessing & feature engineering
-	2.	Model training with:
-	    •	Logistic Regression
-	    •	Random Forest
-	    •	XGBoost
-	3.	Model tuning and evaluation
-	4.	Selecting the best model
-	5.	Saving the model (.bin)
-	6.	Serving predictions via FastAPI
-	7.	Packaging everything in Docker for easy deployment
 
 ⸻
 
