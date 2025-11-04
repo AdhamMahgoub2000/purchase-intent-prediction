@@ -139,6 +139,7 @@ You can use the following JSON example to test the endpoint:
   "visitortype": "returning_visitor",
   "weekend": false
 }
+```
 - Next Enhancements
 
 	•	Add SHAP explainability
