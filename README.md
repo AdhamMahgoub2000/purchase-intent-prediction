@@ -2,7 +2,7 @@
 ________________________________________
 - Project Overview
 
-We built an end-to-end machine learning pipeline:
+I built an end-to-end machine learning pipeline:
 	1.	Data preprocessing & feature engineering
 	2.	Model training with:
 	    •	Logistic Regression
@@ -32,7 +32,7 @@ ______
 
 - Solution Overview
 
-We use user-behavior data to train multiple ML models (Logistic Regression, Random Forest, and XGBoost), evaluate them on real metrics, select the best performing one, and deploy it behind a FastAPI endpoint packaged with Docker for reproducibility and production use.
+I use user-behavior data to train multiple ML models (Logistic Regression, Random Forest, and XGBoost), evaluate them on real metrics, select the best performing one, and deploy it behind a FastAPI endpoint packaged with Docker for reproducibility and production use.
 
 ⸻
 
